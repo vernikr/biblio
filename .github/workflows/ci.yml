@@ -27,7 +27,7 @@ jobs:
       # zod 4.4.3, which is the broken pairing this CI now guards against.
       - uses: pnpm/action-setup@v6.1.0
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
           cache: pnpm
@@ -89,7 +89,7 @@ jobs:
       # an older 22.x minor run against exactly that binary. They used to need a
       # fourth full checkout + install + build of their own; dist/ is already
       # built here, so only the Node binary changes.
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         if: matrix.node-version == 22
         with:
           node-version: "22.0.0"
@@ -113,7 +113,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: pnpm/action-setup@v6.1.0
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: pnpm
@@ -134,7 +134,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: pnpm/action-setup@v6.1.0
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: pnpm
